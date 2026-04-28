@@ -1,0 +1,44 @@
+Shape of You,Perfect
+Shape of You,Sugar
+
+Perfect,Someone Like You
+
+Believer,Radioactive
+Believer,Demons
+Believer,Thunder
+
+Demons,Radioactive
+
+Thunder,Radioactive
+
+Blinding Lights,Save Your Tears
+Blinding Lights,Starboy
+
+Save Your Tears,Starboy
+
+Someone Like You,Hello
+Someone Like You,Rolling in the Deep
+Hello,Rolling in the Deep
+
+Rolling in the Deep,Set Fire to the Rain
+
+Faded,Alone
+Faded,On My Way
+
+Alone,On My Way
+
+Bad Guy,Lovely
+Bad Guy,Happier Than Ever
+
+Lovely,Happier Than Ever
+
+Senorita,Stitches
+
+Memories,Sugar
+Memories,Girls Like You
+Sugar,Girls Like You
+
+Counting Stars,Apologize
+Counting Stars,Radioactive
+
+Apologize,Radioactive
